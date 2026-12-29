@@ -1,4 +1,4 @@
-# student activity management system
+# Student activity management system
 ## Introduction
 The student Activity management system is developed to manage culture and sports event in an  education institution
 
